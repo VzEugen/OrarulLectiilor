@@ -1,4 +1,4 @@
-package md.varzari.magazinonline;
+package md.varzari.orarlectiilor;
 
 import android.app.*;
 import android.content.*;

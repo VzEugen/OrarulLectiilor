@@ -1,10 +1,10 @@
 plugins { id 'com.android.application' }
 
 android {
-    namespace 'md.varzari.magazinonline'
+    namespace 'md.varzari.orarlectiilor'
     compileSdk 36
     defaultConfig {
-        applicationId 'md.varzari.magazinonline'
+        applicationId 'md.varzari.orarlectiilor'
         minSdk 23
         targetSdk 35
         versionCode 1

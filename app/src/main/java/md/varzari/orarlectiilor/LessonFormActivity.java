@@ -1,4 +1,4 @@
-package md.varzari.magazinonline;
+package md.varzari.orarlectiilor;
 
 import android.app.Activity;
 import android.app.TimePickerDialog;
